@@ -6,8 +6,8 @@ line, `form<TAB>flags` - no definitions.
 
 | File | Built from | Source version | Licence |
 | :--- | :--- | :--- | :--- |
-| scan-ja-1.tsv.gz | JMdict, by the Electronic Dictionary Research and Development Group (EDRDG) - https://www.edrdg.org/ | JMdict of 2026-09-26 | CC BY-SA 4.0 |
-| scan-zh-1.tsv.gz | CC-CEDICT, published by MDBG - https://cc-cedict.org/ | CC-CEDICT of 2026-09-26 | CC BY-SA 4.0 |
+| scan-ja-2.tsv.gz | JMdict, by the Electronic Dictionary Research and Development Group (EDRDG) - https://www.edrdg.org/ | JMdict of 2026-12-02 | CC BY-SA 4.0 |
+| scan-zh-2.tsv.gz | CC-CEDICT, published by MDBG - https://cc-cedict.org/ | CC-CEDICT of 2026-12-02 | CC BY-SA 4.0 |
 
 These packs use the EDRDG dictionary files in conformance with the Group's
 licence (https://www.edrdg.org/edrdg/licence.html) and CC-CEDICT under its
