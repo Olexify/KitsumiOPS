@@ -25,19 +25,13 @@ weekly, only while a pack is installed).
 `i` i-adjective, `S` noun that takes する, `p` particle, `c` common form
 (JMdict priority news1 / ichi1 / spec1 / spec2 / gai1).
 
-## Updating (monthly)
+## Updating (monthly, by itself)
 
-The JMdict licence asks software that uses the data to keep it current. Once a
-month:
+The JMdict licence asks software that uses the data to keep it current. On the
+2nd of every month a GitHub job (`.github/workflows/refresh.yml`) downloads the
+latest JMdict and CC-CEDICT, builds the packs with `tools/refresh.js` and
+publishes what changed: a new file with the next version number, `index.json`
+and the dates above. A build that lost many words is not published.
 
-1. Download the latest sources:
-   - http://ftp.edrdg.org/pub/Nihongo/JMdict_e.gz
-   - https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz
-2. `node tools/packs/build-ja.js JMdict_e.gz` and
-   `node tools/packs/build-zh.js cedict_1_0_ts_utf-8_mdbg.txt.gz`
-   (in the Kitsumi development folder). A changed pack gets the next version
-   number and a new file (`scan-ja-2.tsv.gz` ...); an unchanged one is left
-   alone.
-3. Upload the new `.tsv.gz` file(s) and `index.json` here, and update the
-   "Source version" dates above. Keep the older files - older Kitsumi builds
-   still know them.
+Version 1 and the newest two files of each pack are kept.
+To run it at once: Actions, "Refresh the word packs", Run workflow.
